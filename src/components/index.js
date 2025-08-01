@@ -1,4 +1,4 @@
-import TodoForm from "./todoForm.jsx";
-import TodoItem from "./todoItem.jsx";
+import TodoForm from "./TodoForm.jsx";
+import TodoItem from "./TodoItem.jsx";
 
 export {TodoForm , TodoItem}
